@@ -1,0 +1,6 @@
+pipeline/out/
+pipeline/tts/out/
+pipeline/tts/*.onnx
+pipeline/tts/voices.bin
+media/
+__pycache__/

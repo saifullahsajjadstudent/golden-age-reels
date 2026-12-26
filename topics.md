@@ -1,0 +1,37 @@
+# Topic backlog (in posting order). [ ] to do, [x] NNN done, [skip] reason
+Each still needs checking against 2 reliable sources before use. Comment votes can be moved to the top.
+
+- [ ] Measuring the Earth: al-Ma'mun's astronomers, Sinjar plain, 9th c
+- [ ] Earth's radius from a mountain: al-Biruni, Nandana, 11th c
+- [ ] Pi to 16 decimal places: al-Kashi, Samarkand, 1424
+- [ ] Ulugh Beg's star catalogue and observatory, Samarkand, 15th c
+- [ ] Windmills: vertical-axis windmills of Sistan (al-Mas'udi's account), 10th c
+- [ ] The balance of wisdom (density): al-Khazini, Merv, 1121
+- [ ] Specific gravity of minerals: al-Biruni, 11th c
+- [ ] Height of the atmosphere from twilight: Ibn Mu'adh al-Jayyani, Jaén, 11th c
+- [ ] Ibn al-Shatir's planetary models and the Umayyad Mosque sundial, Damascus, 1371
+- [ ] The universal astrolabe (saphaea): al-Zarqali, Toledo, 11th c
+- [ ] Smallpox vs measles: al-Razi, Baghdad, 10th c
+- [ ] Medical case records (Kitab al-Hawi): al-Razi
+- [ ] Licensing exams for doctors: Sinan ibn Thabit, Baghdad, 931
+- [ ] Health tables (Taqwim al-Sihha): Ibn Butlan, 11th c
+- [ ] Waterwheels (norias) of Hama
+- [ ] The candle clock: al-Jazari, 1206
+- [ ] Combination lock: al-Jazari, 1206
+- [ ] Steam-powered spit: Taqi al-Din, Istanbul, 1551
+- [ ] Cubic equations solved with geometry: Omar Khayyam
+- [ ] The word "algorithm": al-Khwarizmi and Hindu-Arabic numerals
+- [ ] Moon illusion explained: Ibn al-Haytham
+- [ ] Doubts on Ptolemy: Ibn al-Haytham's critique
+- [ ] Book of Agriculture: Ibn al-Awwam, Seville, 12th c
+- [ ] Book of Plants: al-Dinawari, 9th c
+- [ ] The philosophical novel: Ibn Tufayl, Hayy ibn Yaqzan, 12th c
+- [ ] Sociology and economics: Ibn Khaldun, Muqaddimah, 1377
+- [ ] Astrolabe maker Mariam al-Ijliya, Aleppo, 10th c (sources thin: verify)
+- [ ] Amicable numbers: Thabit ibn Qurra, 9th c
+- [ ] Mathematical induction ideas: al-Samaw'al / al-Karaji
+- [ ] Al-Idrisi's silver planisphere (if distinct from No. 009) / Piri Reis map, 1513
+- [ ] Ibn Yunus and the Hakimi tables, Cairo, c. 1000
+- [ ] Al-Biruni on India: early comparative study of cultures
+- [ ] Ibn Zuhr (Avenzoar): experimental surgery, Seville, 12th c
+- [ ] Hospital pharmacies and drug inspectors (hisba), Baghdad
