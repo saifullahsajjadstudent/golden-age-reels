@@ -1,0 +1,11 @@
+A candle clock with a falcon that drops a ball every hour, and a swordsman who trims the wick 🕯️
+
+Al-Jazari published it in 1206. A hidden weight pushes the candle up as it burns, so the flame stays in one place, and the slow rise releases the balls one at a time.
+
+Candle clocks were already old: a Chinese poem mentions one in the sixth century. The automatic falcon and swordsman are what make this one special.
+
+📚 Source: al-Jazari, Book of Knowledge of Ingenious Mechanical Devices, tr. Donald Hill
+
+What should No. 049 be? Comment below 👇
+
+#aljazari #engineering #clock #automata #islamicgoldenage #history #historyfacts

@@ -1,0 +1,70 @@
+{
+ "n": 45,
+ "hookTitle": "900 patients, *written down*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Every time you see a doctor, someone writes it down.",
+    "Over a thousand years ago, one physician had around nine hundred cases on record."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was al-Razi, who led hospitals in Rayy and Baghdad."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Famous old books told doctors what should happen.",
+    "Real patients did not always agree."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "So the notes recorded each patient: their age, their symptoms, and what he advised."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "They also recorded what happened next."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Once, he treated one group of patients by bloodletting, and deliberately left another group without it."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "He wrote that he did this to remove his own doubt.",
+    "Today we would call that a comparison group."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "His students gathered the cases into a book after his death.",
+    "Historians call it the oldest and largest collection of its kind from the medieval Islamic world."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Bloodletting was the wrong treatment.",
+    "Checking was the right idea.",
+    "Follow for number forty-six."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Razi,": "al Raa-zee,",
+  "Rayy": "Ray"
+ }
+}

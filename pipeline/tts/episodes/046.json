@@ -1,0 +1,70 @@
+{
+ "n": 46,
+ "hookTitle": "The exam that *doctors had to pass*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Would you let a doctor treat you without any exam?",
+    "In Baghdad, in the year 931, more than eight hundred practitioners were told to prove themselves."
+   ]
+  ],
+  [
+   "person",
+   [
+    "The examiner was Sinan ibn Thabit, chief physician to the caliph."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "The story goes that a patient had died after a doctor's mistake.",
+    "Historians doubt the details, but the order itself is widely reported."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Anyone practising medicine in the city had to come forward."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Sinan questioned them about what they knew."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Those who passed were told which treatments they could give."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "Well-known physicians, and those already in royal service, were excused."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Later, market inspectors also checked on doctors and pharmacists.",
+    "In 1140, Roger the Second of Sicily brought in an exam of his own."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Every medical licence today asks the same question: can you prove it?",
+    "Follow for number forty-seven."
+   ]
+  ]
+ ],
+ "pron": {
+  "931,": "nine thirty-one,",
+  "Sinan": "Si-naan",
+  "Thabit,": "Thaa-bit,",
+  "1140,": "eleven forty,"
+ }
+}

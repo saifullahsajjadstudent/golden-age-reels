@@ -1,0 +1,69 @@
+{
+ "n": 47,
+ "hookTitle": "A health guide *from 1,000 years ago*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Sleep well, eat well, move, and manage your stress.",
+    "That advice is nearly a thousand years old."
+   ]
+  ],
+  [
+   "person",
+   [
+    "It comes from Ibn Butlan, a Christian physician from Baghdad, in the eleventh century."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Medical books were long, dense, and written for experts.",
+    "Ordinary readers got lost."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "So he borrowed a trick from astronomers: he put everything into tables."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "He built it around six things: air, food and drink, movement and rest, sleep, what the body keeps or lets go, and emotions."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Each row takes one item, and each column gives its benefits, its harms, and the remedy."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "You could find your answer at a glance."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "It was translated into Latin in Sicily, as the Tacuinum Sanitatis, and became a richly illustrated favourite in Europe."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Some of its medicine is out of date.",
+    "The layout is not.",
+    "Follow for number forty-eight."
+   ]
+  ]
+ ],
+ "pron": {
+  "Butlan,": "But-laan,",
+  "Tacuinum": "Ta-kwee-num",
+  "Sanitatis,": "Sa-ni-taa-tis,"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "n": 48,
+ "hookTitle": "A clock that *trims its own candle*",
+ "segs": [
+  [
+   "hook",
+   [
+    "This clock runs on a candle.",
+    "Every hour, a falcon drops a metal ball, and a swordsman trims the wick."
+   ]
+  ],
+  [
+   "person",
+   [
+    "It was designed by al-Jazari, and published in 1206."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Candle clocks were an old idea: a Chinese poem mentions one in the sixth century.",
+    "But a shrinking candle moves its flame, and a long wick burns unevenly."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "He slid the candle into a brass tube, with a cap that holds the flame in one place."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "A hidden weight pushes the candle up, as the wax burns away."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "As it rises, it frees one ball an hour, from the falcon's beak."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "At the same moment, the swordsman's arm swings, and clips the wick."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Count the balls, and you know how much of the night has passed.",
+    "He describes four candle clocks, including one with a scribe whose pen points to the time."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "No batteries, no springs, just wax and weight.",
+    "Follow for number forty-nine."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Jazari,": "al Ja-za-ree,",
+  "1206.": "twelve oh six."
+ }
+}

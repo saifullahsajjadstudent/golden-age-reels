@@ -1,0 +1,71 @@
+{
+ "n": 44,
+ "hookTitle": "One instrument, *every city on Earth*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Your phone works in any city.",
+    "For centuries, the best sky computer did not."
+   ]
+  ],
+  [
+   "person",
+   [
+    "In eleventh-century Toledo, al-Zarqali set out to fix that."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "A standard astrolabe needed a different metal plate for each latitude.",
+    "Travel far enough, and yours was wrong."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Most astrolabes flatten the sky as seen from above the pole."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Al-Zarqali looked at it from the side instead."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Now the grid is the same wherever you stand."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "One plate, and a turning ruler, and it works at any latitude."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "King Alfonso the Tenth had his work translated into Spanish.",
+    "Later, the Flemish instrument maker Gemma Frisius brought the idea back into fashion."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Museums still hold examples, including one in Oxford, from Morocco.",
+    "Follow for number forty-five."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Zarqali": "al Zar-kaa-lee",
+  "Al-Zarqali": "Al Zar-kaa-lee",
+  "Toledo,": "Toledo,",
+  "Gemma": "Jemma",
+  "Frisius": "Frizz-ee-us"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "n": 43,
+ "hookTitle": "Copernicus had *a twin*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Copernicus changed astronomy in 1543.",
+    "But some of the mathematics he used had already appeared in Damascus, about two hundred years earlier."
+   ]
+  ],
+  [
+   "person",
+   [
+    "It was the work of Ibn al-Shatir, the official timekeeper of the Umayyad Mosque."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Ptolemy's model made the Moon swing far too close to the Earth.",
+    "If it were right, the Moon should sometimes look almost twice as wide."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "He started again, with one large circle, turning at a steady speed."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "On it he placed a smaller circle, also turning steadily."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "And on that, a third, smaller still."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "Together, these steady circles kept the Moon at a believable distance."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "The Moon model of Copernicus is almost identical.",
+    "Whether he knew about the earlier one is still debated, and there is one big difference: Ibn al-Shatir kept the Earth at the centre."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "He also built the mosque's great sundial, in 1371.",
+    "Follow for number forty-four."
+   ]
+  ]
+ ],
+ "pron": {
+  "Copernicus": "Co-per-ni-cus",
+  "1543.": "fifteen forty-three.",
+  "al-Shatir,": "al Shaa-tir,",
+  "al-Shatir": "al Shaa-tir",
+  "Umayyad": "Oo-my-ad",
+  "Ptolemy's": "Tolemy's",
+  "1371.": "thirteen seventy-one."
+ }
+}

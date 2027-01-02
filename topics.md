@@ -9,14 +9,14 @@ Each still needs checking against 2 reliable sources before use. Comment votes c
 - [x] 036 The balance of wisdom (density): al-Khazini, Merv, 1121
 - [x] 037 Specific gravity of minerals: al-Biruni, 11th c
 - [x] 038 Height of the atmosphere from twilight: Ibn Mu'adh al-Jayyani, Jaén, 11th c
-- [ ] Ibn al-Shatir's planetary models and the Umayyad Mosque sundial, Damascus, 1371
-- [ ] The universal astrolabe (saphaea): al-Zarqali, Toledo, 11th c
+- [x] 043 Ibn al-Shatir's planetary models and the Umayyad Mosque sundial, Damascus, 1371
+- [x] 044 The universal astrolabe (saphaea): al-Zarqali, Toledo, 11th c
 - [x] 042 Smallpox vs measles: al-Razi, Baghdad, 10th c
-- [ ] Medical case records (Kitab al-Hawi): al-Razi
-- [ ] Licensing exams for doctors: Sinan ibn Thabit, Baghdad, 931
-- [ ] Health tables (Taqwim al-Sihha): Ibn Butlan, 11th c
+- [x] 045 Medical case records (Kitab al-Hawi): al-Razi
+- [x] 046 Licensing exams for doctors: Sinan ibn Thabit, Baghdad, 931
+- [x] 047 Health tables (Taqwim al-Sihha): Ibn Butlan, 11th c
 - [x] 041 Waterwheels (norias) of Hama
-- [ ] The candle clock: al-Jazari, 1206
+- [x] 048 The candle clock: al-Jazari, 1206
 - [x] 039 Combination lock: al-Jazari, 1206
 - [x] 040 Steam-powered spit: Taqi al-Din, Istanbul, 1551
 - [ ] Cubic equations solved with geometry: Omar Khayyam
