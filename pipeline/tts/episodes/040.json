@@ -1,0 +1,71 @@
+{
+ "n": 40,
+ "hookTitle": "Steam power, *for kebabs*",
+ "segs": [
+  [
+   "hook",
+   [
+    "In 1551, an engineer wrote down a way to turn a roasting spit with steam.",
+    "Yes, a steam-powered kebab."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was Taqi al-Din, an Ottoman engineer and astronomer."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Roasting meat evenly means turning it for hours, next to a hot fire.",
+    "Usually a person did it, or an animal."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Take a closed copper pot, and fill it with water."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Heat it. The steam has only one way out: a narrow nozzle."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Aim that jet at a wheel with vanes, and the wheel spins."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "The wheel sits on the end of the spit, so the meat turns by itself."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Hero of Alexandria had already spun a ball with steam, some fifteen centuries earlier.",
+    "And Taqi al-Din says people built spits like this in several ways, so he recorded the idea, rather than claiming it."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Steam turbines now make much of the world's electricity.",
+    "Follow for number forty-one."
+   ]
+  ]
+ ],
+ "pron": {
+  "1551,": "fifteen fifty-one,",
+  "Taqi": "Ta-kee",
+  "al-Din,": "ad-deen,",
+  "al-Din": "ad-deen",
+  "kebab.": "ke-bab."
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "n": 34,
+ "hookTitle": "No telescope? *Build it bigger.*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Before telescopes, astronomers had one trick for sharper measurements.",
+    "Build the instrument bigger.",
+    "In Samarkand, one ruler built it as big as a building."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was Ulugh Beg, grandson of the conqueror Timur, a prince who was also a working astronomer."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Most star positions in use still went back to Ptolemy, more than twelve hundred years earlier."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "He set a giant stone arc into the ground, with a radius of about forty metres."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "On an arc that large, a single degree is seventy centimetres long."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "At noon, a spot of sunlight crossed the scale, and the astronomers read its height."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "With their other instruments, they built a catalogue of more than a thousand stars."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "After his death, the observatory fell into ruin.",
+    "His tables were studied as far away as Oxford, and in 1908 an archaeologist dug up the buried arc."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "You can still stand beside it in Samarkand today.",
+    "Follow for number thirty-five."
+   ]
+  ]
+ ],
+ "pron": {
+  "Ulugh": "Oo-loog",
+  "Beg,": "Beg,",
+  "Timur,": "Tee-moor,",
+  "Ptolemy,": "Tolemy,",
+  "1908": "nineteen oh eight"
+ }
+}

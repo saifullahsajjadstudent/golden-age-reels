@@ -39,3 +39,12 @@ Each run makes up to 3 new episodes, so the queue never runs dry.
 - Legacy map spans lon -12 to 62, lat 8 to 56. Use `insetLeft:1` in CONFIG. Labels near the top need dy:40,
   near the right edge align:'right'. Keep at most 4 cities.
 - `outroLine` is 'Which invention should be No. NNN?' using the next number; `nextTeaser` is the next topic's name.
+
+## Lessons from episodes 31 to 42 (use these as the visual standard)
+- Copy the style of `ep31.js` to `ep42.js`, not the older ones: full illustrated scenes (landscape, people, cutaways) using `SX` in
+  `pipeline/common_x.js` (sky, dunes, walker, quadrant, globe with real coastlines, num, tag), loaded automatically from episode 31.
+- `lon0` in CONFIG shifts the map: default -12 to 62 E; `lon0:10` covers 10 to 84 E for Samarkand, Merv, Ghazni and so on.
+- Put text on pictures with `SX.tag` (dark pill), never bare `K.label` over a light background.
+- In the problem scene keep tags above y 320, since the camera zoom pushes lower ones out of frame.
+- `get_voice.sh` installs the full-precision voice model. Do not use the fp16 one: it returns silence for some sentences.
+  `make_audio.py` now stops if a line comes out empty or at an impossible speed.

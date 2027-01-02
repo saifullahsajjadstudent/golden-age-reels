@@ -1,0 +1,73 @@
+{
+ "n": 32,
+ "hookTitle": "The size of the Earth, *from one mountain*",
+ "segs": [
+  [
+   "hook",
+   [
+    "You can measure the size of the whole Earth from a single mountain.",
+    "A scholar worked out how, a thousand years ago."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was Abu Rayhan al-Biruni, and his mountain stood near the fort of Nandana, in today's Pakistan."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "The older method meant marching in a straight line across a desert, for days.",
+    "Al-Biruni wanted a way with no marching at all."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "First, he found the height of the mountain, by sighting its peak from two places."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Then he climbed it, and looked at the horizon.",
+    "From high up, the horizon dips slightly below level."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "He recorded that dip as thirty-four minutes of arc: barely half a degree."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "One height, one angle, one triangle.",
+    "Trigonometry does the rest, and gives the radius of the Earth."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "His answer was remarkably close to the modern one.",
+    "How close is still debated: the length of his cubit is uncertain, and air bends light near the horizon."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "One mountain, one angle, one planet.",
+    "Follow for number thirty-three."
+   ]
+  ]
+ ],
+ "pron": {
+  "Abu": "Aboo",
+  "Rayhan": "Ray-haan",
+  "al-Biruni,": "al Bi-roo-nee,",
+  "Al-Biruni": "Al Bi-roo-nee",
+  "Nandana,": "Nan-da-na,"
+ }
+}

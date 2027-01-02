@@ -1,0 +1,76 @@
+{
+ "n": 33,
+ "hookTitle": "Pi to 16 decimals, *entirely by hand*",
+ "segs": [
+  [
+   "hook",
+   [
+    "In 1424, one man worked out pi to sixteen decimal places.",
+    "No computer. Just ink, paper, and patience."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was Jamshid al-Kashi, a leading mathematician at the court of Ulugh Beg in Samarkand."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Pi never ends, so you can only ever get closer.",
+    "Archimedes had trapped it between two fractions, good to just two decimal places."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Put a polygon inside a circle.",
+    "The more sides it has, the closer it hugs the curve."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Al-Kashi kept doubling the sides, twenty-eight times over."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "He ended with a shape of more than eight hundred million sides."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "Out came pi, correct to sixteen decimal places."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "He wanted a circle the size of the universe, accurate to less than the width of a horse hair.",
+    "Nobody published a better value for more than a hundred and fifty years."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "NASA steers spacecraft with fifteen decimals.",
+    "Al-Kashi had sixteen.",
+    "Follow for number thirty-four."
+   ]
+  ]
+ ],
+ "pron": {
+  "1424,": "fourteen twenty-four,",
+  "Jamshid": "Jam-sheed",
+  "al-Kashi,": "al Kaa-shee,",
+  "Al-Kashi": "Al Kaa-shee",
+  "Ulugh": "Oo-loog",
+  "Beg": "Beg",
+  "Archimedes": "Arkimeedees",
+  "NASA": "Nasa"
+ }
+}

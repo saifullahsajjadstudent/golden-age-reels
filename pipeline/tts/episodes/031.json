@@ -1,0 +1,75 @@
+{
+ "n": 31,
+ "hookTitle": "They sized up the Earth *from a desert*",
+ "segs": [
+  [
+   "hook",
+   [
+    "How do you measure a whole planet without leaving the ground?",
+    "In the ninth century, astronomers walked into the desert to find out."
+   ]
+  ],
+  [
+   "person",
+   [
+    "They worked for al-Ma'mun, the caliph of Baghdad.",
+    "One was Ali ibn Isa, a maker of astrolabes."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Greek books already gave a size, in units called stadia.",
+    "But nobody in Baghdad was sure how long a stadion really was."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "On the flat plain of Sinjar, they measured how high the pole of the sky stood."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Then one team walked due north, the other due south, marking a straight line."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "They stopped when the sky had shifted by exactly one degree."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "That walk was about fifty-six Arabic miles.",
+    "Multiply by three hundred and sixty, and you have the whole Earth."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Their figure reached Europe through the astronomer al-Farghani.",
+    "Centuries later, Columbus used it with the wrong kind of mile, and thought the world was much smaller."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Right number, wrong mile.",
+    "Follow for number thirty-two."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Ma'mun": "al Ma-moon",
+  "al-Marwarrudhi": "al Mar-wa-roo-thee",
+  "Isa,": "Ee-sa,",
+  "Sinjar,": "Sin-jaar,",
+  "stadia.": "stay-dia.",
+  "stadion": "stay-dion",
+  "al-Farghani.": "al Far-gaa-nee."
+ }
+}

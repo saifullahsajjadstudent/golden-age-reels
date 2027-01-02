@@ -101,6 +101,9 @@ def build(ep):
             if j > 0: t += GAP_SENT
             audio, sr = k.create(spoken(sent), voice=VOICE, speed=SPEED, lang=LANG)
             audio = trim(np.asarray(audio, dtype=np.float64))
+            rate = len(sent.split()) / max(.01, len(audio) / sr)
+            if not np.isfinite(audio).all() or len(audio) < .25 * sr or not .8 < rate < 7:
+                raise SystemExit(f'ep{ep} {sid}: bad narration for "{sent}" ({len(audio)/sr:.2f}s, {rate:.1f} words/s)')
             audio = resample_poly(audio, SR, sr)
             dur = len(audio) / SR
             vo.append((t, audio))

@@ -1,0 +1,72 @@
+{
+ "n": 39,
+ "hookTitle": "An 800-year-old *combination lock*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Your suitcase lock has three dials, with numbers.",
+    "This one had four dials, with letters, and it was drawn in 1206."
+   ]
+  ],
+  [
+   "person",
+   [
+    "It comes from al-Jazari, chief engineer at the palace in Diyarbakir."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "A key can be stolen, or copied.",
+    "Then anyone can open the chest."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "So he put four dials on the lid, one in each corner."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Each dial points to sixteen Arabic letters."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Under each dial sit three discs, each with a notch.",
+    "Only the right letters line the notches up."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "When all twelve notches align, the bolts slide free, and the lid opens."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Combination locks already existed in Roman times, and a craftsman named Muhammad al-Asturlabi made boxes like this around 1200.",
+    "A handful survive, in museums from Copenhagen to Boston."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Twelve letters to remember, eight centuries ago.",
+    "Follow for number forty."
+   ]
+  ]
+ ],
+ "pron": {
+  "1206.": "twelve oh six.",
+  "al-Jazari,": "al Ja-za-ree,",
+  "Diyarbakir.": "Dee-yar-ba-keer.",
+  "al-Asturlabi": "al As-tur-laa-bee",
+  "1200.": "twelve hundred."
+ }
+}

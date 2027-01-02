@@ -1,0 +1,74 @@
+{
+ "n": 35,
+ "hookTitle": "The first windmills spun *sideways*",
+ "segs": [
+  [
+   "hook",
+   [
+    "The oldest windmills we know of did not look like this.",
+    "They spun sideways, like a revolving door."
+   ]
+  ],
+  [
+   "person",
+   [
+    "We do not know their builders' names.",
+    "But al-Mas'udi, a tenth-century writer from Baghdad, described windmills at work in Sistan."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Grinding grain takes hours of muscle, or a fast river.",
+    "Sistan had something else: a summer wind that can blow for around a hundred and twenty days."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Build two tall walls, to funnel the wind through a narrow gap."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Stand a tall shaft inside, and hang it with sails."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "One wall shields half of the wheel, so the wind only pushes one side."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "The shaft turns the millstone directly.",
+    "No gears needed."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Windmills appeared in northern Europe by the 1180s, with a different, upright design.",
+    "Whether the two are connected is still debated."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "In Nashtifan, in Iran, old mills like these are still standing.",
+    "Follow for number thirty-six."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Mas'udi,": "al Mas-oo-dee,",
+  "Sistan.": "Sis-taan.",
+  "Sistan": "Sis-taan",
+  "1180s,": "eleven eighties,",
+  "Nashtifan,": "Nash-tee-faan,",
+  "Iran,": "Iraan,"
+ }
+}

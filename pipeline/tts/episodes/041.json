@@ -1,0 +1,73 @@
+{
+ "n": 41,
+ "hookTitle": "A 21-metre wheel *with no engine*",
+ "segs": [
+  [
+   "hook",
+   [
+    "This wheel is twenty-one metres across.",
+    "It lifts water with no engine and no animals, and it was built in 1361."
+   ]
+  ],
+  [
+   "person",
+   [
+    "An inscription names its founder: Aydamar, governor of Hama, in Syria."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "The Orontes river runs low between its banks.",
+    "The city and its gardens sit far above the water."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "Paddles around the rim catch the current, so the river itself turns the wheel."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Wooden boxes on the rim dip under, and fill with water."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "They ride to the top, tip over, and empty into a stone channel."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "An aqueduct carries it on, to the great mosque and the city."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "The idea is much older: a Roman mosaic from nearby Apamea shows a wheel like it.",
+    "But Hama built some of the largest ever, and seventeen of its old wheels have been conserved."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Engineers named it a world landmark in 2006.",
+    "Follow for number forty-two."
+   ]
+  ]
+ ],
+ "pron": {
+  "1361.": "thirteen sixty-one.",
+  "Aydamar,": "Ay-da-mar,",
+  "Hama,": "Ha-ma,",
+  "Hama": "Ha-ma",
+  "Orontes": "Oh-ron-teez",
+  "Apamea": "Apa-mee-a",
+  "2006.": "two thousand and six."
+ }
+}

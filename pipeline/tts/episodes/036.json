@@ -1,0 +1,76 @@
+{
+ "n": 36,
+ "hookTitle": "How to catch fake gold *with water*",
+ "segs": [
+  [
+   "hook",
+   [
+    "How do you catch fake gold, without even scratching it?",
+    "In 1121, one remarkable balance did it with water."
+   ]
+  ],
+  [
+   "person",
+   [
+    "It was described by al-Khazini, of Merv, in today's Turkmenistan.",
+    "Once enslaved, he became a scientist at the Seljuk court."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Mix silver into gold, and it can still look perfect.",
+    "On an ordinary scale, a fake can weigh exactly the same."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "First, weigh the piece in air."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Then weigh it again in water.",
+    "Water pushes up, so everything seems lighter."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Silver takes up more room than gold, so the water pushes it harder."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "His balance used five pans, so he could work out how much of each metal was inside."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "The idea goes back to Archimedes.",
+    "Al-Biruni and Omar Khayyam worked on it too, and al-Khazini refined it for the sultan's treasury."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Engineers have built and tested a modern copy.",
+    "Follow for number thirty-seven."
+   ]
+  ]
+ ],
+ "pron": {
+  "1121,": "eleven twenty-one,",
+  "al-Khazini,": "al Khaa-zi-nee,",
+  "al-Khazini": "al Khaa-zi-nee",
+  "Merv,": "Merv,",
+  "Seljuk": "Sel-jook",
+  "Archimedes.": "Arkimeedees.",
+  "Al-Biruni": "Al Bi-roo-nee",
+  "Khayyam": "Kai-yaam"
+ }
+}

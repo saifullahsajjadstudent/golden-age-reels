@@ -1,0 +1,70 @@
+{
+ "n": 38,
+ "hookTitle": "How high *is the sky?*",
+ "segs": [
+  [
+   "hook",
+   [
+    "The sun has set, so why is the sky still bright?",
+    "In the eleventh century, a mathematician used that glow to work out how high the air goes."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was Ibn Mu'adh al-Jayyani, from Jaén, in Islamic Spain."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Nobody could climb up to see where the air ends.",
+    "He needed a clue he could read from the ground."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "After sunset, the ground is in shadow.",
+    "But sunlight still catches the air high above you."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "That glow fades out when the sun is about eighteen degrees below the horizon."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "At that moment, the last ray skims the Earth, and lights the highest air you can see."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "Add the size of the Earth, solve the triangle, and the top of the air comes out about fifty-two miles up."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Europe used his figure for centuries, until Kepler and others allowed for the way air bends light."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Today, space is often said to begin at sixty-two miles.",
+    "Follow for number thirty-nine."
+   ]
+  ]
+ ],
+ "pron": {
+  "Mu'adh": "Moo-aath",
+  "al-Jayyani,": "al Jay-yaa-nee,",
+  "Jaén,": "Hah-en,",
+  "al-Haytham": "al Hay-tham"
+ }
+}

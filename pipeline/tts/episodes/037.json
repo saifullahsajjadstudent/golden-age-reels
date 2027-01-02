@@ -1,0 +1,71 @@
+{
+ "n": 37,
+ "hookTitle": "Real ruby, *or red glass?*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Is that a real ruby, or just red glass?",
+    "A thousand years ago, one scholar could tell, with a flask, a scale, and some water."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was al-Biruni, working in Ghazni, in today's Afghanistan, at a court famous for its treasure."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Two stones can look identical.",
+    "And you cannot measure an odd-shaped gem with a ruler."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "So he built a metal flask, shaped like a cone, with a thin spout on the side."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Fill it with water, right up to the spout.",
+    "Then drop in the stone."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "The stone pushes out exactly its own volume of water."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "Weigh the stone, weigh the water, and compare.",
+    "Each mineral has its own number, and glass gives itself away."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "Many of his results for metals and gems sit close to modern values.",
+    "His methods survived because al-Khazini copied them down, a century later."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "Gem labs still check density today.",
+    "Follow for number thirty-eight."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Biruni,": "al Bi-roo-nee,",
+  "Ghazni,": "Gaz-nee,",
+  "al-Khazini": "al Khaa-zi-nee"
+ }
+}

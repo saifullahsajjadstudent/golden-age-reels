@@ -1,24 +1,24 @@
 # Topic backlog (in posting order). [ ] to do, [x] NNN done, [skip] reason
 Each still needs checking against 2 reliable sources before use. Comment votes can be moved to the top.
 
-- [ ] Measuring the Earth: al-Ma'mun's astronomers, Sinjar plain, 9th c
-- [ ] Earth's radius from a mountain: al-Biruni, Nandana, 11th c
-- [ ] Pi to 16 decimal places: al-Kashi, Samarkand, 1424
-- [ ] Ulugh Beg's star catalogue and observatory, Samarkand, 15th c
-- [ ] Windmills: vertical-axis windmills of Sistan (al-Mas'udi's account), 10th c
-- [ ] The balance of wisdom (density): al-Khazini, Merv, 1121
-- [ ] Specific gravity of minerals: al-Biruni, 11th c
-- [ ] Height of the atmosphere from twilight: Ibn Mu'adh al-Jayyani, Jaén, 11th c
+- [x] 031 Measuring the Earth: al-Ma'mun's astronomers, Sinjar plain, 9th c
+- [x] 032 Earth's radius from a mountain: al-Biruni, Nandana, 11th c
+- [x] 033 Pi to 16 decimal places: al-Kashi, Samarkand, 1424
+- [x] 034 Ulugh Beg's star catalogue and observatory, Samarkand, 15th c
+- [x] 035 Windmills: vertical-axis windmills of Sistan (al-Mas'udi's account), 10th c
+- [x] 036 The balance of wisdom (density): al-Khazini, Merv, 1121
+- [x] 037 Specific gravity of minerals: al-Biruni, 11th c
+- [x] 038 Height of the atmosphere from twilight: Ibn Mu'adh al-Jayyani, Jaén, 11th c
 - [ ] Ibn al-Shatir's planetary models and the Umayyad Mosque sundial, Damascus, 1371
 - [ ] The universal astrolabe (saphaea): al-Zarqali, Toledo, 11th c
-- [ ] Smallpox vs measles: al-Razi, Baghdad, 10th c
+- [x] 042 Smallpox vs measles: al-Razi, Baghdad, 10th c
 - [ ] Medical case records (Kitab al-Hawi): al-Razi
 - [ ] Licensing exams for doctors: Sinan ibn Thabit, Baghdad, 931
 - [ ] Health tables (Taqwim al-Sihha): Ibn Butlan, 11th c
-- [ ] Waterwheels (norias) of Hama
+- [x] 041 Waterwheels (norias) of Hama
 - [ ] The candle clock: al-Jazari, 1206
-- [ ] Combination lock: al-Jazari, 1206
-- [ ] Steam-powered spit: Taqi al-Din, Istanbul, 1551
+- [x] 039 Combination lock: al-Jazari, 1206
+- [x] 040 Steam-powered spit: Taqi al-Din, Istanbul, 1551
 - [ ] Cubic equations solved with geometry: Omar Khayyam
 - [ ] The word "algorithm": al-Khwarizmi and Hindu-Arabic numerals
 - [ ] Moon illusion explained: Ibn al-Haytham

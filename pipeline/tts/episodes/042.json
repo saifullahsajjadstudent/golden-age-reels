@@ -1,0 +1,71 @@
+{
+ "n": 42,
+ "hookTitle": "Two diseases, *one rash*",
+ "segs": [
+  [
+   "hook",
+   [
+    "Smallpox and measles both begin with a fever, then a rash.",
+    "For a long time, doctors struggled to tell them apart.",
+    "One physician wrote down how."
+   ]
+  ],
+  [
+   "person",
+   [
+    "He was al-Razi, who ran hospitals in Rayy and Baghdad, about eleven hundred years ago."
+   ]
+  ],
+  [
+   "problem",
+   [
+    "Both spread quickly, and both could kill.",
+    "But they did not behave the same way."
+   ]
+  ],
+  [
+   "s1",
+   [
+    "He compared the early signs.",
+    "Back pain, he wrote, points more to smallpox."
+   ]
+  ],
+  [
+   "s2",
+   [
+    "Nausea and distress are stronger in measles."
+   ]
+  ],
+  [
+   "s3",
+   [
+    "Then he watched the rash itself: its colour, its shape, and how it changed from day to day."
+   ]
+  ],
+  [
+   "s4",
+   [
+    "And he noticed that people who survived smallpox did not catch it again."
+   ]
+  ],
+  [
+   "legacy",
+   [
+    "His short book was translated into Latin, Greek and English, and stayed in print into the nineteenth century."
+   ]
+  ],
+  [
+   "cta",
+   [
+    "In 1980, smallpox was declared gone from the world.",
+    "It began with careful observation.",
+    "Follow for number forty-three."
+   ]
+  ]
+ ],
+ "pron": {
+  "al-Razi,": "al Raa-zee,",
+  "Rayy": "Ray",
+  "1980,": "nineteen eighty,"
+ }
+}
